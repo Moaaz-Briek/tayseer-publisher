@@ -1,0 +1,30 @@
+:root { --navy: #0b1f3a; --gold: #c9a24b; --bg: #f4f2ec; --card: #fff; --line: #e3ded1; --ink: #17202e; --muted: #667085; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 'IBM Plex Sans Arabic', Tahoma, sans-serif; }
+header { background: var(--navy); color: #fff; padding: 20px 16px; text-align: center; }
+header h1 { margin: 0; font-size: 1.35rem; }
+header p, footer { margin: 4px 0 0; font-size: .9rem; opacity: .8; }
+nav, main, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+nav { display: flex; gap: 8px; overflow-x: auto; padding-top: 16px; padding-bottom: 8px; }
+footer { padding-bottom: 32px; text-align: center; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin: 12px 0 20px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.time { background: var(--gold); color: var(--navy); font-weight: 700; border-radius: 999px; padding: 4px 14px; }
+h2 { margin: 0; font-size: 1.1rem; }
+h3 { margin: 18px 0 8px; font-size: 1rem; }
+.images { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 14px; align-items: end; }
+figure { margin: 0; text-align: center; }
+figure img { width: 100%; height: 300px; object-fit: contain; background: var(--bg); border-radius: 10px; }
+figcaption { font-size: .85rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 6px; }
+.btn { font: inherit; font-size: .9rem; border: 1px solid var(--line); background: #fff; color: var(--navy); border-radius: 10px; padding: 8px 16px; cursor: pointer; text-decoration: none; white-space: nowrap; }
+.btn.primary, .btn[aria-pressed='true'] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.box { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+pre { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: .95rem; }
+pre[dir='ltr'] { text-align: left; }
+.note { color: var(--muted); font-size: .9rem; }
+.done { display: flex; flex-wrap: wrap; gap: 12px; border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.done label { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+#toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 10px 20px; border-radius: 999px; }
+#toast[hidden] { display: none; }
