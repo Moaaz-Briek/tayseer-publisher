@@ -15,7 +15,7 @@
             else if (k.startsWith('on')) n.addEventListener(k.slice(2), v)
             else n.setAttribute(k, v === true ? '' : v)
         }
-        n.append(...kids.flat().filter(Boolean))
+        n.append(...kids.flat(Infinity).filter(Boolean))
         return n
     }
 
